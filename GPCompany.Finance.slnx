@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="GPCompany.Finance.Application/GPCompany.Finance.Application.csproj" Id="7871d229-17ad-457b-8864-6133a29dd899" />
+    <Project Path="GPCompany.Finance.Domain/GPCompany.Finance.Domain.csproj" />
+    <Project Path="GPCompany.Finance.Infra/GPCompany.Finance.Infra.csproj" Id="b0e831a3-95ff-4b71-8574-3d2ce7b6dc26" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="GPCompany.Finance.Api/GPCompany.Finance.Api.csproj" Id="09660c83-f06a-4a2a-a78f-dd1fd7b066da" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="GPCompany.Finance.Tests.Application/GPCompany.Finance.Tests.Application.csproj" Id="09a58bc2-4bc2-4bcc-98ce-9477075d6fc8" />
+  </Folder>
+</Solution>
